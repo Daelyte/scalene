@@ -11,4 +11,4 @@ pyperf==2.0.0
 rich>=10.7.0
 setuptools>=65.5.1
 pynvml~=11.0.0
-wheel~=0.38.1
+wheel~=0.46.2
